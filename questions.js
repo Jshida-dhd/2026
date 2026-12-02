@@ -272,7 +272,7 @@ const courses = [
   },
   {
     "name": "心理学",
-    "password": "pshco",
+    "password": "Shinri",
     "questions": [
       [
         "1879年にライプツィヒ大学に心理学の実験室を開設し、実験心理学の成立に貢献した人物は誰でしょう？",
